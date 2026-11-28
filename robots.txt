@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://furnace-installation-ottawa.netlify.app/sitemap.xml
